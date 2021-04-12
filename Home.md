@@ -12,7 +12,7 @@ Welcome to the test wiki!
   <h2>Lunes</h2>
   <a href="https://www.aprenderinglesrapidoyfacil.com/2012/12/28/los-dias-de-la-semana-en-ingles-con-pronunciacion-y-ejercicios-de-listening/">Enlace a días de la semana en inglés.</a>
   <h3>Horario</h3>
-  <a href="#">Enlace desactivado</a>
+  <a href="#" target='_blank'>Enlace desactivado</a>
   <h4>Mañana</h4>
   <p>Lista de la compra</p>
   <ul> 
