@@ -8,11 +8,11 @@ Welcome to the test wiki!
 
  <body>
   <h1>Tareas de la semana</h1>
-  <a href="#footer">Saltar al pie de página</a>
+  <a href="#footer" target='_blank'>Saltar al pie de página</a>
   <h2>Lunes</h2>
   <a href="https://www.aprenderinglesrapidoyfacil.com/2012/12/28/los-dias-de-la-semana-en-ingles-con-pronunciacion-y-ejercicios-de-listening/">Enlace a días de la semana en inglés.</a>
   <h3>Horario</h3>
-  <a href="#" target='_blank'>Enlace desactivado</a>
+  <a href="#">Enlace desactivado</a>
   <h4>Mañana</h4>
   <p>Lista de la compra</p>
   <ul> 
@@ -37,6 +37,8 @@ Welcome to the test wiki!
     <li>Meterlo en el horno</li>
     <li>Dejarlo 30 minutos</li>
     <li>Comerlo</li>
+    <a href="#"><img src="https://i.blogs.es/1679a6/bizcocho-de-tres-ingredientes/1366_2000.jpg" alt="Bizcocho rico rico."></a>
+    
   </ol>
  </body>
  <footer id=footer>Tareas realizadas primera semana de abril</footer>
