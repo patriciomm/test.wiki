@@ -6,3 +6,16 @@ La bandera de León es color carmesí 💜.
 <hr>
 Además hemos hecho una review de etiquetas, atributos y parámetros html para la realización de documentos html y que nos servirán para la maquetación en el diseño Web. 💪 
 <hr>
+
+
+# 04/13
+
+Hemos aprendido a realizar tablas en html. Etiquetas interesantes:
+<table>
+<caption>
+<thead>
+<tbody>
+<tfoot>
+<tr>
+<th>
+<td>
