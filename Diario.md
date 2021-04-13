@@ -11,6 +11,7 @@ Además hemos hecho una review de etiquetas, atributos y parámetros html para l
 # 04/13
 
 Hemos aprendido a realizar tablas en html. Etiquetas interesantes:
+```
 <table>
 <caption>
 <thead>
