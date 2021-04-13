@@ -20,5 +20,5 @@ Hemos aprendido a realizar tablas en html. Etiquetas interesantes:
 <tr>
 <th>
 <td>
-
+```
 Los formularios son datos rellenados por el usuario que necesitan de un botón Submit para enviar los datos a una base de datos en el servidor que los maneje.
