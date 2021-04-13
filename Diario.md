@@ -1,9 +1,9 @@
 # 04/09
 
 Hoy aprendí que cada marca comercial tiene su PANTONE. De esta forma la empresa garantiza que siempre que se imprima su logo o se empaquete su producto el color del envase o de su logo sea siempre el mismo. Así se crea confianza en el usuario para que adquiera su producto sin dudar si es una estafa.
-<hr>
+
 La bandera de León es color carmesí 💜.  
-<hr>
+
 Además hemos hecho una review de etiquetas, atributos y parámetros html para la realización de documentos html y que nos servirán para la maquetación en el diseño Web. 💪 
 <hr>
 
