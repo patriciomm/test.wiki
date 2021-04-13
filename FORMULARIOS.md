@@ -29,4 +29,6 @@ Es muy importante introducir el tipo de input adecuado por tema de accesibilidad
 
 Otras etiquetas de interes:
 ```
-<select> 
+<select> : permiten trabajar con una o varias opciones. 
+```
+Cada opción hay que etiquetarla dentro de una etiqueta option. Para seleccionar varias opciones se utiliza la tecla CTRL.
