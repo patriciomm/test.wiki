@@ -17,6 +17,9 @@ Recordad con que etiquetas se establece un orden jerárquico y con cuales se enu
 	  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Hummus is a delicious thick paste used heavily in Greek and Middle Eastern dishes. It is very tasty with salad, grilled meats and pitta breads.</p>
 
 	  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong> Ingredients</strong></p>
+	  <table>
+	  	<tr>
+		  <td>
 
     <ul>
 		<li>1 can (400g) of chick peas (garbanzo beans)</li>
@@ -27,7 +30,11 @@ Recordad con que etiquetas se establece un orden jerárquico y con cuales se enu
     	<li>1 clove of garlic</li>
     	<li>A dash of olive oil</li>
 	  </ul>
-	
+			</td>
+			<td>
+				<img src="https://www.eroski.es/wp-content/uploads/2018/11/4-humus.jpg" style="width:150px;height:150px;">
+			</td>
+	</table>
 		
 	  <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong> Instructions</strong>
  
