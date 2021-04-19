@@ -208,3 +208,63 @@ Dr Eleanor Gaye
 University of Awesome motto: "Be awesome to each other." -- The memoirs of Bill S Preston, Esq
 	  </body>
 	</html>
+
+```
+Ejercicio 5- formulario
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>Preferencias:</legend>
+        <input type="checkbox" id="asignatura" name="asignatura" value="asignaturageografia">
+        <label for="asignatura"> Geografía</label>
+        <input type="checkbox" id="asignatura" name="asignatura" value="asignaturalengua">
+        <label for="asignatura"> Lengua</label>
+        <input type="checkbox" id="asignatura" name="asignatura" value="asignaturamatematicas">
+        <label for="asignatura"> Matemáticas</label>
+        <input type="checkbox" id="asignatura" name="asignatura" value="asignaturahistoria">
+        <label for="asignatura"> Historia</label><br>
+        <textarea name="message" rows="8" cols="56">Escribe aquí, por favor.</textarea><br>
+
+        <label for="dni">DNI</label>
+        <input type="text" id="dni" name="dni">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre">
+        <label for="apellidos">Apellidos</label>
+        <input type="text" id="apellidos" name="apellidos"><br>
+        
+        <label for="fecha">Elija una fecha</label>
+        <input type="date" id="fecha"><br>
+        <label for="color">Elija un color</label>
+        <input type="color" id="color"><br>
+        <label for="hora">Elija una hora</label>
+        <input type="time" id="hora"><br>
+
+        <label for="velocidad"></label>
+        <select name="velocidad" id="velocidad">
+            <option value="100_mbits">100 Mbits</option>
+            <option value="1000_mbits">1000 Mbits</option>
+        </select>
+        <br>
+        <input type="radio" id="lenguaje" name="lenguaje" value="lenguaje_python">
+        <label for="lenguaje">Python</label>
+        <input type="radio" id="lenguaje" name="lenguaje" value="lenguaje_html">
+        <label for="lenguaje">HTML</label>
+        <input type="radio" id="lenguaje" name="lenguaje" value="lenguaje_java">
+        <label for="lenguaje">JAVA</label>
+        <input type="radio" id="lenguaje" name="lenguaje" value="lenguaje_visual">
+        <label for="lenguaje">Visual Basic</label><br>
+
+        </fieldset>
+    </form>
+</body>
+</html>
